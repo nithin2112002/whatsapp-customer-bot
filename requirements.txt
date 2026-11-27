@@ -1,0 +1,11 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0.30
+pymysql>=1.1
+cryptography>=42        # PyMySQL needs this for MySQL 8 caching_sha2_password
+openai>=1.40            # AzureOpenAI client
+twilio>=9.0             # WhatsApp sending + request signature validation
+httpx>=0.27             # CRM calls (and FastAPI TestClient)
+python-multipart>=0.0.9 # Twilio webhooks are form-encoded
+python-dotenv>=1.0
+pytest>=8

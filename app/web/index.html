@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReplyDesk: WhatsApp customer support bot that captures leads</title>
+  <meta name="description" content="Answer customer questions on WhatsApp 24/7, recommend the right plan or product, and capture qualified leads straight into your CRM.">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="dot"></span>ReplyDesk</a>
+      <nav class="nav-links">
+        <a href="#demo">Live demo</a>
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a class="btn small" href="/app#signup">Start free</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Reply to every customer on WhatsApp, day and night.</h1>
+        <p class="lead">An AI assistant for gyms, real-estate agents, study-abroad consultants and shops. It answers FAQs, recommends the right plan or product, and collects lead details for your sales team, without you typing the same answer twice.</p>
+        <div class="cta">
+          <a class="btn big" href="/app#signup">Create your bot</a>
+          <a class="btn big secondary" href="#demo">Try the live demo</a>
+        </div>
+        <p class="small muted mt14">Bring your own Twilio WhatsApp number. Set up in about 10 minutes.</p>
+      </div>
+      <div class="card">
+        <h3>What your customers see</h3>
+        <div class="chat auto-h">
+          <div class="chat-body min280">
+            <div class="bubble user">Hi, do you have a plan for weight loss?</div>
+            <div class="bubble bot">Yes! Our <strong>Personal Training (12 sessions)</strong> is built for weight loss (INR 9,000), or the <strong>Quarterly Membership</strong> at INR 6,500 if you'd like classes too. Which sounds closer to you?</div>
+            <div class="bubble user">Quarterly. I'm Asha</div>
+            <div class="bubble bot">Great choice, Asha! When would you like to start, so I can book your free trial?</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="demo">
+    <div class="wrap">
+      <h2>Try it yourself</h2>
+      <p class="muted">Pick a sample business and chat like a customer. Watch the lead panel fill in as you share details.</p>
+      <div class="split">
+        <div>
+          <div class="tabs" id="demo-tabs" role="tablist"></div>
+          <div id="demo-chat"></div>
+          <div class="chips" id="demo-chips"></div>
+          <p class="err" id="demo-err"></p>
+        </div>
+        <div class="card">
+          <h3 id="demo-title">What the bot knows</h3>
+          <p class="muted" id="demo-about">Each business has its own FAQs, catalog and the details it needs from a lead. You set all of this in your dashboard.</p>
+          <ul class="small muted">
+            <li>FAQ answers come straight from your saved answers.</li>
+            <li>Recommendations only use items in your catalog, with your real prices.</li>
+            <li>If the bot doesn't know, it says so and offers to have your team follow up.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="grid">
+        <div class="card"><div class="step-num">1</div><h3>Describe your business</h3><p class="muted">Sign up, add your hours, policies, FAQs and catalog. Pick which details you need from a lead.</p></div>
+        <div class="card"><div class="step-num">2</div><h3>Connect WhatsApp</h3><p class="muted">Paste your Twilio credentials and number, point Twilio's webhook at us, and test your bot right in the dashboard.</p></div>
+        <div class="card"><div class="step-num">3</div><h3>Get qualified leads</h3><p class="muted">Leads land in your dashboard and your CRM. Export to CSV any time, and take over any chat when a human is needed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="wrap">
+      <h2>Built for small businesses</h2>
+      <div class="grid">
+        <div class="card"><h3>Instant FAQ answers</h3><p class="muted">Common questions are answered from your own words, immediately, with no AI cost for exact matches.</p></div>
+        <div class="card"><h3>Personal recommendations</h3><p class="muted">Matches plans, properties, programmes or products to what the customer says they need and can afford.</p></div>
+        <div class="card"><h3>Lead capture that feels like chat</h3><p class="muted">Asks one question at a time and saves details as they arrive. No forms.</p></div>
+        <div class="card"><h3>CRM sync</h3><p class="muted">Signed webhook for Zapier, n8n or Zoho, or direct HubSpot contacts. Failed pushes are kept and retryable.</p></div>
+        <div class="card"><h3>Human handoff</h3><p class="muted">Complaints, refunds and "let me talk to a person" pause the bot. Resume it with one click.</p></div>
+        <div class="card"><h3>You own your numbers</h3><p class="muted">Messages flow through your own Twilio account; your auth token is stored encrypted.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap center">
+      <h2>Stop answering the same questions all day.</h2>
+      <p class="muted">Free to set up. Test the bot in your browser before any customer sees it.</p>
+      <a class="btn big" href="/app#signup" id="cta-signup">Create your bot</a>
+    </div>
+  </section>
+
+  <footer><div class="wrap">ReplyDesk · Built with FastAPI, Twilio WhatsApp API, Azure OpenAI and MySQL</div></footer>
+
+  <script src="/static/common.js"></script>
+  <script src="/static/landing.js"></script>
+</body>
+</html>
